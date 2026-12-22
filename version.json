@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "download_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.0/TheResurgence.exe",
-  "zip_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.0/TheResurgence_UNICO_EXE.zip",
-  "notes": "The Resurgence v2.0.0: Escudo anti-consola y anti-comandos de 4 capas para invitados, sincronización automática de túneles UDP y optimizaciones de estabilidad."
+  "version": "2.0.1",
+  "download_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.1/TheResurgence.exe",
+  "zip_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.1/TheResurgence_UNICO_EXE.zip",
+  "notes": "Hotfix v2.0.1: lectura en vivo de la IP/puerto real de PortWarp Desktop (sin caché vieja), sondeo cada 3s y fix de texto {0}/{1}."
 }
