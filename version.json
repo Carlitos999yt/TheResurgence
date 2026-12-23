@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "download_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.1/TheResurgence.exe",
-  "zip_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.1/TheResurgence_UNICO_EXE.zip",
-  "notes": "Hotfix v2.0.1: lectura en vivo de la IP/puerto real de PortWarp Desktop (sin caché vieja), sondeo cada 3s y fix de texto {0}/{1}."
+  "version": "2.0.2",
+  "download_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.2/TheResurgence.exe",
+  "zip_url": "https://github.com/Carlitos999yt/TheResurgence/releases/download/v2.0.2/TheResurgence_UNICO_EXE.zip",
+  "notes": "Optimización v2.0.2: proxy UDP cero asignaciones (menos jitter), espera inicial 450ms → 120ms, DoH para PortWarp/Pinggy y menor uso de CPU al jugar."
 }
